@@ -1,8 +1,7 @@
 import axios from 'axios'
 import { Log } from '../utils/logger'
 
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://4.224.186.213/evaluation-service'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/evaluation-service'
 
 const TOKEN = import.meta.env.VITE_EVALUATION_TOKEN
 

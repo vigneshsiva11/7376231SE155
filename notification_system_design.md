@@ -49,7 +49,7 @@ Notifications endpoint:
 GET /notifications?limit={limit}&page={page}&notification_type={type}
 ```
 
-The token is read from `VITE_EVALUATION_TOKEN` in `.env.local`. The repository includes `.env.example` and excludes real environment files from Git.
+In local development, the frontend calls `/evaluation-service` and Vite proxies that path to the remote evaluation service. This keeps browser traffic on `localhost:3000` and avoids cross-origin issues during assessment runs. The token is read from `VITE_EVALUATION_TOKEN` in `.env.local`. The repository includes `.env.example` and excludes real environment files from Git.
 
 ## Logging Middleware
 

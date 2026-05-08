@@ -2,7 +2,7 @@
 
 Record a short video before final submission that shows:
 
-1. Starting the frontend with `npm run dev -- --port 3000`.
+1. Starting the frontend with `npm run dev`.
 2. Opening `http://localhost:3000`.
 3. All Notifications loading real API data.
 4. Filtering by Placement, Result, and Event.

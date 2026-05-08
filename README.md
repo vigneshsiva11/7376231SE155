@@ -14,7 +14,7 @@ This repository contains the campus notification assessment project.
 ```bash
 cd notification_app_fe
 npm install
-npm run dev -- --port 3000
+npm run dev
 ```
 
 The app runs at:
@@ -28,7 +28,7 @@ http://localhost:3000
 Create `notification_app_fe/.env.local` from `notification_app_fe/.env.example` and add a valid access token:
 
 ```text
-VITE_API_BASE_URL=http://4.224.186.213/evaluation-service
+VITE_API_BASE_URL=/evaluation-service
 VITE_EVALUATION_TOKEN=your_valid_token
 ```
 

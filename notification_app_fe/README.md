@@ -24,14 +24,14 @@ npm install
 Create `.env.local` from `.env.example`:
 
 ```text
-VITE_API_BASE_URL=http://4.224.186.213/evaluation-service
+VITE_API_BASE_URL=/evaluation-service
 VITE_EVALUATION_TOKEN=replace_with_valid_access_token
 ```
 
 ## Run
 
 ```bash
-npm run dev -- --port 3000
+npm run dev
 ```
 
 Open:
@@ -49,4 +49,4 @@ npm run build
 
 ## Notes
 
-The evaluation token is time-limited. If the API returns 401 or 403, add a fresh token to `.env.local` and restart the dev server.
+The Vite dev server proxies `/evaluation-service` to `http://4.224.186.213/evaluation-service` to keep browser requests on `localhost:3000`. The evaluation token is time-limited. If the API returns 401 or 403, add a fresh token to `.env.local` and restart the dev server.
